@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>စိတ်ဆိုးပြေတော့နော် 💙</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="hearts-container"></div>
+
+    <!-- စာမျက်နှာ ၁ -->
+    <div id="screen-1" class="screen active">
+        <h1 class="main-title">စိတ်ဆိုးနေသေးလား<br>ဟင်... 🥺</h1>
+        
+        <div class="sticker-box">
+            <!-- Dudu ငိုနေတဲ့ ချစ်စရာ Sticker -->
+            <svg class="bear-gif" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+                <!-- နားရွက်များ -->
+                <circle cx="45" cy="48" r="22" fill="#d9a773"/>
+                <circle cx="135" cy="48" r="22" fill="#d9a773"/>
+                <circle cx="45" cy="48" r="11" fill="#f3d5b5"/>
+                <circle cx="135" cy="48" r="11" fill="#f3d5b5"/>
+                <!-- မျက်နှာ -->
+                <ellipse cx="90" cy="100" rx="58" ry="50" fill="#e6b88a"/>
+                <!-- ပါးနီနီလေးများ -->
+                <ellipse cx="52" cy="110" rx="10" ry="6" fill="#ff9ebb" opacity="0.75"/>
+                <ellipse cx="128" cy="110" rx="10" ry="6" fill="#ff9ebb" opacity="0.75"/>
+                <!-- မျက်လုံး ငိုနေပုံ -->
+                <path d="M58 92 Q68 82 78 92" stroke="#3b2818" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <path d="M102 92 Q112 82 122 92" stroke="#3b2818" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <!-- မျက်ရည်စက်များ -->
+                <path d="M62 98 Q58 112 62 118 Q66 112 62 98 Z" fill="#4dabf7"/>
+                <path d="M118 98 Q114 112 118 118 Q122 112 118 98 Z" fill="#4dabf7"/>
+                <!-- နှာခေါင်းနှင့် ပါးစပ် -->
+                <ellipse cx="90" cy="103" rx="7" ry="5" fill="#5c3d24"/>
+                <path d="M80 116 Q90 108 100 116" stroke="#3b2818" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                <!-- လက်ကလေးများ -->
+                <ellipse cx="42" cy="142" rx="16" ry="12" fill="#e6b88a"/>
+                <ellipse cx="138" cy="142" rx="16" ry="12" fill="#e6b88a"/>
+            </svg>
+            <p class="sticker-caption">DUDU SORRY</p>
+        </div>
+
+        <p class="sub-text">စိတ်ဆိုးပြေတော့နော် 💙</p>
+
+        <div class="btn-group" id="choice-buttons">
+            <button id="yes-btn" class="btn btn-primary">ဆိုးတယ်</button>
+            <button id="no-btn" class="btn btn-primary">မဆိုးတော့ဘူး</button>
+        </div>
+    </div>
+
+    <!-- စာမျက်နှာ ၂ -->
+    <div id="screen-2" class="screen hidden">
+        <h1 class="sorry-big-text">Sorry 🥺</h1>
+
+        <div class="bottom-stickers">
+            <!-- ဘယ်ဘက်ထောင့် Bubu ပန်ဒါ Sticker -->
+            <svg class="corner-sticker" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="30" r="15" fill="#2b2d42"/>
+                <circle cx="92" cy="30" r="15" fill="#2b2d42"/>
+                <ellipse cx="60" cy="68" rx="40" ry="34" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+                <ellipse cx="44" cy="65" rx="9" ry="11" fill="#2b2d42" transform="rotate(-12 44 65)"/>
+                <ellipse cx="76" cy="65" rx="9" ry="11" fill="#2b2d42" transform="rotate(12 76 65)"/>
+                <circle cx="45" cy="64" r="3" fill="#ffffff"/>
+                <circle cx="75" cy="64" r="3" fill="#ffffff"/>
+                <ellipse cx="60" cy="74" rx="5" ry="3.5" fill="#2b2d42"/>
+                <path d="M54 80 Q60 86 66 80" stroke="#2b2d42" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </svg>
+
+            <!-- ညာဘက်ထောင့် Dudu ဝက်ဝံ Sticker -->
+            <svg class="corner-sticker" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="30" r="15" fill="#d9a773"/>
+                <circle cx="92" cy="30" r="15" fill="#d9a773"/>
+                <ellipse cx="60" cy="68" rx="40" ry="34" fill="#e6b88a"/>
+                <circle cx="45" cy="64" r="5" fill="#3b2818"/>
+                <circle cx="75" cy="64" r="5" fill="#3b2818"/>
+                <ellipse cx="36" cy="74" rx="7" ry="4.5" fill="#ff9ebb" opacity="0.7"/>
+                <ellipse cx="84" cy="74" rx="7" ry="4.5" fill="#ff9ebb" opacity="0.7"/>
+                <ellipse cx="60" cy="73" rx="5" ry="3.5" fill="#5c3d24"/>
+                <path d="M54 80 Q60 86 66 80" stroke="#3b2818" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- စာမျက်နှာ ၃ -->
+    <div id="screen-3" class="screen hidden">
+        <div class="envelope-wrapper" id="open-envelope-btn">
+            <div class="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-seal">💙</div>
+            </div>
+        </div>
+        <button class="btn btn-primary open-letter-btn" id="open-letter-text-btn">
+            💌 ဤစာအိတ်လေးကို ဖွင့်ပါ
+        </button>
+    </div>
+
+    <!-- စာမျက်နှာ ၄ -->
+    <div id="screen-4" class="screen hidden">
+        <div class="letter-card">
+            <!-- စာရွက် ၁ ချစ်စရာ Sticker -->
+            <svg class="card-sticker" viewBox="0 0 140 120" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="48" cy="68" rx="28" ry="25" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+                <circle cx="28" cy="42" r="10" fill="#2b2d42"/>
+                <circle cx="64" cy="42" r="10" fill="#2b2d42"/>
+                <circle cx="42" cy="65" r="3.5" fill="#2b2d42"/>
+                <circle cx="58" cy="65" r="3.5" fill="#2b2d42"/>
+                <ellipse cx="92" cy="68" rx="28" ry="25" fill="#e6b88a"/>
+                <circle cx="76" cy="42" r="10" fill="#d9a773"/>
+                <circle cx="112" cy="42" r="10" fill="#d9a773"/>
+                <circle cx="84" cy="65" r="3.5" fill="#3b2818"/>
+                <circle cx="100" cy="65" r="3.5" fill="#3b2818"/>
+                <path d="M70 34 C70 26 58 26 58 35 C58 42 70 48 70 48 C70 48 82 42 82 35 C82 26 70 26 70 34 Z" fill="#ff4d79"/>
+            </svg>
+            <h2 class="letter-title">Happy Forever! ✨</h2>
+            <p class="letter-body">
+                ဒီစာလေးကို ဖတ်နေရပြီဆိုရင် မောင့်ဘက်က တကယ့်ကို စိတ်ရင်းမှန်နဲ့ တောင်းပန်နေလို့ပါနော်။ 
+                မောင့်အမှားအတွက် စိတ်မကောင်းပါနဲ့တော့နော်... အမြဲတမ်း မောင့်ဘေးမှာ ရှိနေပေးပါ။ 💙
+            </p>
+            <div class="card-buttons">
+                <button id="next-letter-btn" class="btn btn-primary">ဆက်ဖတ်ရန် ✨</button>
+                <button id="close-letter-1" class="btn btn-secondary">ပြန်စမည် 🔄</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- စာမျက်နှာ ၅ -->
+    <div id="screen-5" class="screen hidden">
+        <div class="letter-card">
+            <!-- စာရွက် ၂ ချစ်စရာ Sticker -->
+            <svg class="card-sticker" viewBox="0 0 140 120" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="70" cy="62" r="36" fill="#fff0f6"/>
+                <path d="M70 95 C70 95 32 70 32 45 C32 30 46 22 58 30 C64 34 68 40 70 44 C72 40 76 34 82 30 C94 22 108 30 108 45 C108 70 70 95 70 95 Z" fill="#ff4d79"/>
+                <circle cx="56" cy="52" r="4" fill="#ffffff"/>
+                <circle cx="84" cy="52" r="4" fill="#ffffff"/>
+                <path d="M58 66 Q70 76 82 66" stroke="#ffffff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            </svg>
+            <h2 class="letter-title">My Special One 💌</h2>
+            <p class="letter-body">
+                တကယ်တော့ မောင်က မောင့်ချစ်သူလေးကို ဂရုစိုက်မိလွန်းလို့ အခုလိုတွေ ဖြစ်သွားရတာပါ။ 
+                စိတ်မဆိုးပါနဲ့တော့နော်။ မောင်တောင်းပန်ပါတယ်... 
+                နောက်ဆို ဒီလိုအမှားမျိုး ထပ်မလုပ်တော့ပါဘူး။ အမြဲတမ်း ပျော်ပျော်ရွှင်ရွှင်နဲ့ မောင့်ဘေးနားမှာ ရှိနေပေးပါ။ 
+                အရမ်းချစ်တယ်နော်! အမြဲတမ်း ဂရုစိုက်ပါတယ်။ 💙💙💙
+            </p>
+            <div class="card-buttons">
+                <button id="restart-btn" class="btn btn-dark">အစမှ ပြန်စမည် 🔄</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
